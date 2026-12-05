@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setting_pc_window_mode_title">PC Window Mode</string>
+    <string name="setting_pc_window_mode_desc">Shows the game like a PC window: 16:9 with black bars on the left and right</string>
+    <string name="setting_custom_resolution_title">Game Resolution</string>
+    <string name="herry_resolution_auto">Auto (resolution slider)</string>
+
+    <string-array name="herry_resolution_names">
+        <item>@string/herry_resolution_auto</item>
+        <item>480p</item>
+        <item>540p</item>
+        <item>720p</item>
+        <item>900p</item>
+        <item>1080p</item>
+    </string-array>
+
+    <string-array name="herry_resolution_values">
+        <item>auto</item>
+        <item>480</item>
+        <item>540</item>
+        <item>720</item>
+        <item>900</item>
+        <item>1080</item>
+    </string-array>
+</resources>

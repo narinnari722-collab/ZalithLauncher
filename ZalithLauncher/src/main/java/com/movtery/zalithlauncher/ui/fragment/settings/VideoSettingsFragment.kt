@@ -167,6 +167,22 @@ class VideoSettingsFragment : AbstractSettingsFragment(R.layout.settings_fragmen
             ignoreNotchLauncher.setGone()
         }
 
+        SwitchSettingsWrapper(
+            context,
+            AllSettings.pcWindowMode,
+            binding.pcWindowModeLayout,
+            binding.pcWindowMode
+        )
+
+        ListSettingsWrapper(
+            context,
+            AllSettings.customResolution,
+            binding.customResolutionLayout,
+            binding.customResolutionTitle,
+            binding.customResolutionValue,
+            R.array.herry_resolution_names, R.array.herry_resolution_values
+        ).setRequiresReboot()
+
         SeekBarSettingsWrapper(
             context,
             AllSettings.resolutionRatio,

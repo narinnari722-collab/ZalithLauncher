@@ -29,6 +29,12 @@ class AllSettings {
         val resolutionRatio = IntSettingUnit("resolutionRatio", 100)
 
         @JvmStatic
+        val pcWindowMode = BooleanSettingUnit("pcWindowMode", false)
+
+        @JvmStatic
+        val customResolution = StringSettingUnit("customResolution", "auto")
+
+        @JvmStatic
         val sustainedPerformance = BooleanSettingUnit("sustainedPerformance", false)
 
         @JvmStatic

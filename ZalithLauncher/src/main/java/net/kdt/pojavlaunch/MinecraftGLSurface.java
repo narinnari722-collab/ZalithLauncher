@@ -50,6 +50,25 @@ import fr.spse.gamepad_remapper.RemapperView;
  * Class dealing with showing minecraft surface and taking inputs to dispatch them to minecraft
  */
 public class MinecraftGLSurface extends View implements GrabListener {
+
+    /** HerryLauncher: PC window mode, narrows the game view, centers it, black bars on the sides */
+    private void applyGameViewWidth(int layoutWidth, boolean pcMode) {
+        applyWidthTo(this, layoutWidth);
+        if (mSurface != null) applyWidthTo(mSurface, layoutWidth);
+        if (pcMode && getParent() instanceof View) {
+            ((View) getParent()).setBackgroundColor(android.graphics.Color.BLACK);
+        }
+    }
+
+    private static void applyWidthTo(View view, int width) {
+        ViewGroup.LayoutParams lp = view.getLayoutParams();
+        if (lp == null || lp.width == width) return;
+        lp.width = width;
+        if (lp instanceof android.widget.FrameLayout.LayoutParams) {
+            ((android.widget.FrameLayout.LayoutParams) lp).gravity = android.view.Gravity.CENTER_HORIZONTAL;
+        }
+        view.setLayoutParams(lp);
+    }
     /* Gamepad object for gamepad inputs, instantiated on need */
     private Gamepad mGamepad = null;
     /* The RemapperView.Builder object allows you to set which buttons to remap */
@@ -348,8 +367,28 @@ public class MinecraftGLSurface extends View implements GrabListener {
 
     /** Called when the size need to be set at any point during the surface lifecycle **/
     public void refreshSize() {
-        int newWidth = Tools.getDisplayFriendlyRes(Tools.currentDisplayMetrics.widthPixels, AllStaticSettings.scaleFactor);
-        int newHeight = Tools.getDisplayFriendlyRes(Tools.currentDisplayMetrics.heightPixels, AllStaticSettings.scaleFactor);
+        int screenW = Tools.currentDisplayMetrics.widthPixels;
+        int screenH = Tools.currentDisplayMetrics.heightPixels;
+        int baseW = screenW;
+        boolean pcMode = false;
+        if (AllSettings.getPcWindowMode().getValue()) {
+            int pcW = Math.round(screenH * 16f / 9f);
+            if (pcW < screenW) {
+                baseW = pcW;
+                pcMode = true;
+            }
+        }
+        applyGameViewWidth(pcMode ? baseW : ViewGroup.LayoutParams.MATCH_PARENT, pcMode);
+        int customH = 0;
+        try {
+            String customValue = AllSettings.getCustomResolution().getValue();
+            if (!"auto".equals(customValue)) customH = Integer.parseInt(customValue);
+        } catch (Exception ignored) {}
+        if (customH > 0) {
+            AllStaticSettings.scaleFactor = Math.min(1f, customH / (float) screenH);
+        }
+        int newWidth = Tools.getDisplayFriendlyRes(baseW, AllStaticSettings.scaleFactor);
+        int newHeight = Tools.getDisplayFriendlyRes(screenH, AllStaticSettings.scaleFactor);
         if (newHeight < 1 || newWidth < 1) {
             Logging.e("MGLSurface", String.format(Locale.getDefault(), "Impossible resolution : %dx%d", newWidth, newHeight));
             return;
