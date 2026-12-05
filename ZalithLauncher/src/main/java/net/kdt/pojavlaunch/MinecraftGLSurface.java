@@ -55,8 +55,8 @@ public class MinecraftGLSurface extends View implements GrabListener {
     private void applyGameViewWidth(int layoutWidth, boolean pcMode) {
         applyWidthTo(this, layoutWidth);
         if (mSurface != null) applyWidthTo(mSurface, layoutWidth);
-        if (pcMode && getParent() instanceof View) {
-            ((View) getParent()).setBackgroundColor(android.graphics.Color.BLACK);
+        if (getParent() instanceof View) {
+            ((View) getParent()).setBackgroundColor(pcMode ? android.graphics.Color.BLACK : android.graphics.Color.TRANSPARENT);
         }
     }
 
