@@ -25,7 +25,7 @@
             android:layout_height="wrap_content"
             android:singleLine="true"
             android:textSize="@dimen/_11sdp"
-            android:textColor="@color/primary_text" />
+            android:textColor="?attr/hc_primary_text" />
 
         <TextView
             android:id="@+id/renderer_id"

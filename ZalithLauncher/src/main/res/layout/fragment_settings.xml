@@ -37,7 +37,7 @@
             android:id="@+id/settings_tab"
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
-            android:background="@color/menu_overlay"
+            android:background="?attr/hc_menu_overlay"
             app:layout_constraintEnd_toStartOf="@+id/shadowView"
             app:layout_constraintStart_toStartOf="parent"
             app:tab_draw_indicator="true"
@@ -73,7 +73,7 @@
                     android:layout_marginStart="@dimen/_8sdp"
                     android:layout_toEndOf="@+id/video_image"
                     android:text="@string/setting_category_video"
-                    android:textColor="@color/black_or_white" />
+                    android:textColor="?attr/hc_black_or_white" />
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
 
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
@@ -104,7 +104,7 @@
                     android:layout_marginStart="@dimen/_8sdp"
                     android:layout_toEndOf="@+id/controls_image"
                     android:text="@string/setting_category_control"
-                    android:textColor="@color/black_or_white" />
+                    android:textColor="?attr/hc_black_or_white" />
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
 
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
@@ -135,7 +135,7 @@
                     android:layout_marginStart="@dimen/_8sdp"
                     android:layout_toEndOf="@+id/game_image"
                     android:text="@string/setting_category_game"
-                    android:textColor="@color/black_or_white" />
+                    android:textColor="?attr/hc_black_or_white" />
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
 
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
@@ -166,7 +166,7 @@
                     android:layout_marginStart="@dimen/_8sdp"
                     android:layout_toEndOf="@+id/launcher_image"
                     android:text="@string/setting_category_launcher"
-                    android:textColor="@color/black_or_white" />
+                    android:textColor="?attr/hc_black_or_white" />
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
 
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
@@ -197,7 +197,7 @@
                     android:layout_marginStart="@dimen/_8sdp"
                     android:layout_toEndOf="@+id/experimental_image"
                     android:text="@string/setting_category_experimental"
-                    android:textColor="@color/black_or_white" />
+                    android:textColor="?attr/hc_black_or_white" />
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
 
         </com.angcyo.tablayout.DslTabLayout>

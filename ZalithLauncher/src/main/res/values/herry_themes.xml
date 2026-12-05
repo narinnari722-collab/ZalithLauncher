@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="HerryColors_Blue">
+        <item name="hc_black_or_white">@color/black_or_white</item>
+        <item name="hc_background_app">@color/background_app</item>
+        <item name="hc_background_app_error">@color/background_app_error</item>
+        <item name="hc_background_overlay">@color/background_overlay</item>
+        <item name="hc_background_status_bar">@color/background_status_bar</item>
+        <item name="hc_background_menu_top">@color/background_menu_top</item>
+        <item name="hc_background_menu_top_error">@color/background_menu_top_error</item>
+        <item name="hc_background_menu_element">@color/background_menu_element</item>
+        <item name="hc_background_ripple_effect">@color/background_ripple_effect</item>
+        <item name="hc_button_background">@color/button_background</item>
+        <item name="hc_button_background_selected">@color/button_background_selected</item>
+        <item name="hc_dialog_background">@color/dialog_background</item>
+        <item name="hc_menu_bar">@color/menu_bar</item>
+        <item name="hc_menu_bar_text">@color/menu_bar_text</item>
+        <item name="hc_menu_overlay">@color/menu_overlay</item>
+        <item name="hc_menu_progress">@color/menu_progress</item>
+        <item name="hc_background_item">@color/background_item</item>
+        <item name="hc_background_item_selected">@color/background_item_selected</item>
+        <item name="hc_background_item_disabled">@color/background_item_disabled</item>
+        <item name="hc_background_sponsor_intermediate">@color/background_sponsor_intermediate</item>
+        <item name="hc_background_sponsor_advanced">@color/background_sponsor_advanced</item>
+        <item name="hc_edit_box_fill">@color/edit_box_fill</item>
+        <item name="hc_edit_box_fill_selected">@color/edit_box_fill_selected</item>
+        <item name="hc_mod_category_fill">@color/mod_category_fill</item>
+        <item name="hc_text_background_fill">@color/text_background_fill</item>
+        <item name="hc_settings_category">@color/settings_category</item>
+        <item name="hc_favorite_color">@color/favorite_color</item>
+        <item name="hc_icon_color">@color/icon_color</item>
+        <item name="hc_primary_text">@color/primary_text</item>
+    </style>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="hc_black_or_white" format="color" />
+    <attr name="hc_background_app" format="color" />
+    <attr name="hc_background_app_error" format="color" />
+    <attr name="hc_background_overlay" format="color" />
+    <attr name="hc_background_status_bar" format="color" />
+    <attr name="hc_background_menu_top" format="color" />
+    <attr name="hc_background_menu_top_error" format="color" />
+    <attr name="hc_background_menu_element" format="color" />
+    <attr name="hc_background_ripple_effect" format="color" />
+    <attr name="hc_button_background" format="color" />
+    <attr name="hc_button_background_selected" format="color" />
+    <attr name="hc_dialog_background" format="color" />
+    <attr name="hc_menu_bar" format="color" />
+    <attr name="hc_menu_bar_text" format="color" />
+    <attr name="hc_menu_overlay" format="color" />
+    <attr name="hc_menu_progress" format="color" />
+    <attr name="hc_background_item" format="color" />
+    <attr name="hc_background_item_selected" format="color" />
+    <attr name="hc_background_item_disabled" format="color" />
+    <attr name="hc_background_sponsor_intermediate" format="color" />
+    <attr name="hc_background_sponsor_advanced" format="color" />
+    <attr name="hc_edit_box_fill" format="color" />
+    <attr name="hc_edit_box_fill_selected" format="color" />
+    <attr name="hc_mod_category_fill" format="color" />
+    <attr name="hc_text_background_fill" format="color" />
+    <attr name="hc_settings_category" format="color" />
+    <attr name="hc_favorite_color" format="color" />
+    <attr name="hc_icon_color" format="color" />
+    <attr name="hc_primary_text" format="color" />
+</resources>

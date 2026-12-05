@@ -8,7 +8,7 @@
             <padding
                 android:bottom="@dimen/padding_input_bottom"
                 android:top="@dimen/padding_input_top" />
-            <solid android:color="@color/edit_box_fill" />
+            <solid android:color="?attr/hc_edit_box_fill" />
         </shape>
     </item>
     <item android:drawable="?attr/selectableItemBackground"/>
